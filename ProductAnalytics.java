@@ -51,12 +51,6 @@ public class ProductAnalytics {
         .count() > 0;
 
 
-
-        //for (Product p : productCatalog) {
-          //  if (p.stock() == 0) {
-            //    return true;
-            //}
-        //}
-        //return false;
     }
 }
+
